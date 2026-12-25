@@ -1,53 +1,40 @@
 # Valorant Recreation
 
-![Project Banner](https://github.com/user-attachments/assets/cba33746-e7e3-4cb0-b8ca-9783fe2f66bf)
+![Valorant Recreation banner](https://github.com/user-attachments/assets/cba33746-e7e3-4cb0-b8ca-9783fe2f66bf)
 
-*An HTML, CSS, and JavaScript recreation inspired by the popular game Valorant.*
+A frontend interface recreation inspired by Riot Games' [Valorant](https://playvalorant.com/en-us/), built with HTML, CSS, and JavaScript.
 
----
+**Live Demo:** [nitishkumarpandittt.github.io/Valorant-Recreation](https://nitishkumarpandittt.github.io/Valorant-Recreation/)
 
-## 📝 Overview
+## Features
 
-This project is a frontend recreation inspired by the aesthetics and design of Riot Games' [Valorant](https://playvalorant.com/en-us/). Built using **HTML**, **CSS**, and **JavaScript**, it aims to replicate the visual appeal of the game's interface.
+- **Agent Selection UI:** Interactive roster view inspired by Valorant's agent screen.
+- **Map Overview:** Visual map showcase replicating in-game map cards.
+- **Responsive Design & Animations:** CSS transitions and layout scaling across screen sizes.
 
----
-
-## 🚀 Features
-
-- 🎨 **Responsive Design**: Adapts seamlessly to various screen sizes.
-- ⚡ **Interactive Elements**: Engaging UI components for an immersive experience.
-- 🔄 **Smooth Animations**: CSS animations to enhance user interaction.
-
----
-
-## 📸 Screenshots
+## Screenshots
 
 ### Agent Selection
-
-![Image](https://github.com/user-attachments/assets/2736cd73-a16f-4636-88f3-3a611ef1c267)
-
-*Interactive agent selection screen inspired by Valorant's character roster.*
+![Agent Selection](https://github.com/user-attachments/assets/2736cd73-a16f-4636-88f3-3a611ef1c267)
 
 ### Map Overview
+![Map Overview](https://github.com/user-attachments/assets/c06fb4dd-3d7b-466c-976b-cedb5745b26c)
 
-![Image](https://github.com/user-attachments/assets/c06fb4dd-3d7b-466c-976b-cedb5745b26c)
+## Tech Stack
 
-*Detailed map overview replicating Valorant's in-game maps.*
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
----
+## Local Setup
 
-## 🛠️ Technologies Used
+```bash
+git clone https://github.com/nitishkumarpandittt/Valorant-Recreation.git
+cd Valorant-Recreation
+```
 
-- **HTML5**: For structuring the web content.
-- **CSS3**: For styling and layout.
-- **JavaScript**: For interactive features.
+Open `index.html` in your browser (or serve via VS Code Live Server).
 
----
+## Disclaimer
 
-## 🔧 Installation
-
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/Nitish-Kumar-Pandit/Valorant-Recreation.git
-   cd Valorant-Recreation
+Built for frontend practice only; all Valorant trademarks and assets belong to Riot Games.
